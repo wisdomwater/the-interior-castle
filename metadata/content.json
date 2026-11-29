@@ -1,0 +1,1898 @@
+{
+  "schemaVersion": 1,
+  "content": [
+    {
+      "id": "copyright-print",
+      "path": "copyright.md",
+      "type": "copyright",
+      "title": "Copyright (print)",
+      "includeIn": [
+        "pdf",
+        "paperback"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "copyright-digital",
+      "path": "copyright-epub.md",
+      "type": "copyright",
+      "title": "Copyright (digital)",
+      "includeIn": [
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "preface",
+      "path": "preface.md",
+      "type": "preface",
+      "title": "Preface",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    },
+    {
+      "id": "day-001",
+      "path": "chapters/001.md",
+      "type": "devotional",
+      "title": "Day 1 — A Will That Consents",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 1
+    },
+    {
+      "id": "day-002",
+      "path": "chapters/002.md",
+      "type": "devotional",
+      "title": "Day 2 — A Work Offered Back to God",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 2
+    },
+    {
+      "id": "day-003",
+      "path": "chapters/003.md",
+      "type": "devotional",
+      "title": "Day 3 — A Castle Made of Light",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 3
+    },
+    {
+      "id": "day-004",
+      "path": "chapters/004.md",
+      "type": "devotional",
+      "title": "Day 4 — The Room at the Center",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 4
+    },
+    {
+      "id": "day-005",
+      "path": "chapters/005.md",
+      "type": "devotional",
+      "title": "Day 5 — The Gate of Prayer",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 5
+    },
+    {
+      "id": "day-006",
+      "path": "chapters/006.md",
+      "type": "devotional",
+      "title": "Day 6 — The Gate of the Heart",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 6
+    },
+    {
+      "id": "day-007",
+      "path": "chapters/007.md",
+      "type": "devotional",
+      "title": "Day 7 — The First Rooms",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 7
+    },
+    {
+      "id": "day-008",
+      "path": "chapters/008.md",
+      "type": "devotional",
+      "title": "Day 8 — The Hidden Sun",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 8
+    },
+    {
+      "id": "day-009",
+      "path": "chapters/009.md",
+      "type": "devotional",
+      "title": "Day 9 — The Wide Castle",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 9
+    },
+    {
+      "id": "day-010",
+      "path": "chapters/010.md",
+      "type": "devotional",
+      "title": "Day 10 — The Room of Humility",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 10
+    },
+    {
+      "id": "day-011",
+      "path": "chapters/011.md",
+      "type": "devotional",
+      "title": "Day 11 — The Subtle Work of Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 11
+    },
+    {
+      "id": "day-012",
+      "path": "chapters/012.md",
+      "type": "devotional",
+      "title": "Day 12 — Love Is the Measure",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 12
+    },
+    {
+      "id": "day-013",
+      "path": "chapters/013.md",
+      "type": "devotional",
+      "title": "Day 13 — When the King Begins to Call",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 13
+    },
+    {
+      "id": "day-014",
+      "path": "chapters/014.md",
+      "type": "devotional",
+      "title": "Day 14 — The Tug of Two Worlds",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 14
+    },
+    {
+      "id": "day-015",
+      "path": "chapters/015.md",
+      "type": "devotional",
+      "title": "Day 15 — Do Not Turn Back",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 15
+    },
+    {
+      "id": "day-016",
+      "path": "chapters/016.md",
+      "type": "devotional",
+      "title": "Day 16 — The Way of the Cross",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 16
+    },
+    {
+      "id": "day-017",
+      "path": "chapters/017.md",
+      "type": "devotional",
+      "title": "Day 17 — The Quiet Fire of Prayer",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 17
+    },
+    {
+      "id": "day-018",
+      "path": "chapters/018.md",
+      "type": "devotional",
+      "title": "Day 18 — Blessed, Yet Still Watching",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 18
+    },
+    {
+      "id": "day-019",
+      "path": "chapters/019.md",
+      "type": "devotional",
+      "title": "Day 19 — The Honest Heart",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 19
+    },
+    {
+      "id": "day-020",
+      "path": "chapters/020.md",
+      "type": "devotional",
+      "title": "Day 20 — The Gift of Not Owning God",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 20
+    },
+    {
+      "id": "day-021",
+      "path": "chapters/021.md",
+      "type": "devotional",
+      "title": "Day 21 — Peace Without Sweetness",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 21
+    },
+    {
+      "id": "day-022",
+      "path": "chapters/022.md",
+      "type": "devotional",
+      "title": "Day 22 — When Trials Reveal Us",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 22
+    },
+    {
+      "id": "day-023",
+      "path": "chapters/023.md",
+      "type": "devotional",
+      "title": "Day 23 — Walking Without Clinging",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 23
+    },
+    {
+      "id": "day-024",
+      "path": "chapters/024.md",
+      "type": "devotional",
+      "title": "Day 24 — Love Is the True Measure",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 24
+    },
+    {
+      "id": "day-025",
+      "path": "chapters/025.md",
+      "type": "devotional",
+      "title": "Day 25 — Learning Through Loss",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 25
+    },
+    {
+      "id": "day-026",
+      "path": "chapters/026.md",
+      "type": "devotional",
+      "title": "Day 26 — Turning Toward the Light",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 26
+    },
+    {
+      "id": "day-027",
+      "path": "chapters/027.md",
+      "type": "devotional",
+      "title": "Day 27 — The Gentle Beginning of Mystery",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 27
+    },
+    {
+      "id": "day-028",
+      "path": "chapters/028.md",
+      "type": "devotional",
+      "title": "Day 28 — When God Widens the Heart",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 28
+    },
+    {
+      "id": "day-029",
+      "path": "chapters/029.md",
+      "type": "devotional",
+      "title": "Day 29 — Love Is Not a Feeling",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 29
+    },
+    {
+      "id": "day-030",
+      "path": "chapters/030.md",
+      "type": "devotional",
+      "title": "Day 30 — The Peace Beneath the Noise",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 30
+    },
+    {
+      "id": "day-031",
+      "path": "chapters/031.md",
+      "type": "devotional",
+      "title": "Day 31 — The Quiet Spring",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 31
+    },
+    {
+      "id": "day-032",
+      "path": "chapters/032.md",
+      "type": "devotional",
+      "title": "Day 32 — The Fragrance Within",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 32
+    },
+    {
+      "id": "day-033",
+      "path": "chapters/033.md",
+      "type": "devotional",
+      "title": "Day 33 — The Way of Humble Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 33
+    },
+    {
+      "id": "day-034",
+      "path": "chapters/034.md",
+      "type": "devotional",
+      "title": "Day 34 — Let the Mill Clack On",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 34
+    },
+    {
+      "id": "day-035",
+      "path": "chapters/035.md",
+      "type": "devotional",
+      "title": "Day 35 — The Two Fountains",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 35
+    },
+    {
+      "id": "day-036",
+      "path": "chapters/036.md",
+      "type": "devotional",
+      "title": "Day 36 — Love Without Reaching",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 36
+    },
+    {
+      "id": "day-037",
+      "path": "chapters/037.md",
+      "type": "devotional",
+      "title": "Day 37 — Rest When the King Draws Near",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 37
+    },
+    {
+      "id": "day-038",
+      "path": "chapters/038.md",
+      "type": "devotional",
+      "title": "Day 38 — When Love Widens the Heart",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 38
+    },
+    {
+      "id": "day-039",
+      "path": "chapters/039.md",
+      "type": "devotional",
+      "title": "Day 39 — Stay Near the Source",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 39
+    },
+    {
+      "id": "day-040",
+      "path": "chapters/040.md",
+      "type": "devotional",
+      "title": "Day 40 — The Certainty That Remains",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 40
+    },
+    {
+      "id": "day-041",
+      "path": "chapters/041.md",
+      "type": "devotional",
+      "title": "Day 41 — The Cellar of Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 41
+    },
+    {
+      "id": "day-042",
+      "path": "chapters/042.md",
+      "type": "devotional",
+      "title": "Day 42 — The Hidden Butterfly",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 42
+    },
+    {
+      "id": "day-043",
+      "path": "chapters/043.md",
+      "type": "devotional",
+      "title": "Day 43 — The Butterfly Emerges",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 43
+    },
+    {
+      "id": "day-044",
+      "path": "chapters/044.md",
+      "type": "devotional",
+      "title": "Day 44 — The Sweet Ache of Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 44
+    },
+    {
+      "id": "day-045",
+      "path": "chapters/045.md",
+      "type": "devotional",
+      "title": "Day 45 — Soft as Wax in Love’s Hands",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 45
+    },
+    {
+      "id": "day-046",
+      "path": "chapters/046.md",
+      "type": "devotional",
+      "title": "Day 46 — The Deeper Union",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 46
+    },
+    {
+      "id": "day-047",
+      "path": "chapters/047.md",
+      "type": "devotional",
+      "title": "Day 47 — Love That Can Be Seen",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 47
+    },
+    {
+      "id": "day-048",
+      "path": "chapters/048.md",
+      "type": "devotional",
+      "title": "Day 48 — The Truth of Small Things",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 48
+    },
+    {
+      "id": "day-049",
+      "path": "chapters/049.md",
+      "type": "devotional",
+      "title": "Day 49 — The Union That Looks Like Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 49
+    },
+    {
+      "id": "day-050",
+      "path": "chapters/050.md",
+      "type": "devotional",
+      "title": "Day 50 — The Bridegroom’s Visit",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 50
+    },
+    {
+      "id": "day-051",
+      "path": "chapters/051.md",
+      "type": "devotional",
+      "title": "Day 51 — The Quiet Drift",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 51
+    },
+    {
+      "id": "day-052",
+      "path": "chapters/052.md",
+      "type": "devotional",
+      "title": "Day 52 — Held by His Hand",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 52
+    },
+    {
+      "id": "day-053",
+      "path": "chapters/053.md",
+      "type": "devotional",
+      "title": "Day 53 — The Wound of Longing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 53
+    },
+    {
+      "id": "day-054",
+      "path": "chapters/054.md",
+      "type": "devotional",
+      "title": "Day 54 — When Love Is Misunderstood",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 54
+    },
+    {
+      "id": "day-055",
+      "path": "chapters/055.md",
+      "type": "devotional",
+      "title": "Day 55 — When Even God Feels Far Away",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 55
+    },
+    {
+      "id": "day-056",
+      "path": "chapters/056.md",
+      "type": "devotional",
+      "title": "Day 56 — Light After the Storm",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 56
+    },
+    {
+      "id": "day-057",
+      "path": "chapters/057.md",
+      "type": "devotional",
+      "title": "Day 57 — The Wound of Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 57
+    },
+    {
+      "id": "day-058",
+      "path": "chapters/058.md",
+      "type": "devotional",
+      "title": "Day 58 — The Gentle Wound",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 58
+    },
+    {
+      "id": "day-059",
+      "path": "chapters/059.md",
+      "type": "devotional",
+      "title": "Day 59 — The Spark of Fire",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 59
+    },
+    {
+      "id": "day-060",
+      "path": "chapters/060.md",
+      "type": "devotional",
+      "title": "Day 60 — The Fragrance of His Nearness",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 60
+    },
+    {
+      "id": "day-061",
+      "path": "chapters/061.md",
+      "type": "devotional",
+      "title": "Day 61 — When God Speaks Softly",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 61
+    },
+    {
+      "id": "day-062",
+      "path": "chapters/062.md",
+      "type": "devotional",
+      "title": "Day 62 — Words That Bring Peace",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 62
+    },
+    {
+      "id": "day-063",
+      "path": "chapters/063.md",
+      "type": "devotional",
+      "title": "Day 63 — Walking in Humble Listening",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 63
+    },
+    {
+      "id": "day-064",
+      "path": "chapters/064.md",
+      "type": "devotional",
+      "title": "Day 64 — Words That Set the Heart at Rest",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 64
+    },
+    {
+      "id": "day-065",
+      "path": "chapters/065.md",
+      "type": "devotional",
+      "title": "Day 65 — The Certainty That Remains",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 65
+    },
+    {
+      "id": "day-066",
+      "path": "chapters/066.md",
+      "type": "devotional",
+      "title": "Day 66 — Listening Without Fear",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 66
+    },
+    {
+      "id": "day-067",
+      "path": "chapters/067.md",
+      "type": "devotional",
+      "title": "Day 67 — When Love Makes Us Small",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 67
+    },
+    {
+      "id": "day-068",
+      "path": "chapters/068.md",
+      "type": "devotional",
+      "title": "Day 68 — When God Takes the Lead",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 68
+    },
+    {
+      "id": "day-069",
+      "path": "chapters/069.md",
+      "type": "devotional",
+      "title": "Day 69 — Lifted Into Mystery",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 69
+    },
+    {
+      "id": "day-070",
+      "path": "chapters/070.md",
+      "type": "devotional",
+      "title": "Day 70 — The Room Full of Wonders",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 70
+    },
+    {
+      "id": "day-071",
+      "path": "chapters/071.md",
+      "type": "devotional",
+      "title": "Day 71 — The Doors Close, and Love Takes Over",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 71
+    },
+    {
+      "id": "day-072",
+      "path": "chapters/072.md",
+      "type": "devotional",
+      "title": "Day 72 — The Fruit That Remains",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 72
+    },
+    {
+      "id": "day-073",
+      "path": "chapters/073.md",
+      "type": "devotional",
+      "title": "Day 73 — When You Are No Longer Your Own",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 73
+    },
+    {
+      "id": "day-074",
+      "path": "chapters/074.md",
+      "type": "devotional",
+      "title": "Day 74 — A Glimpse of Home",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 74
+    },
+    {
+      "id": "day-075",
+      "path": "chapters/075.md",
+      "type": "devotional",
+      "title": "Day 75 — A Heart That Cannot Settle",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 75
+    },
+    {
+      "id": "day-076",
+      "path": "chapters/076.md",
+      "type": "devotional",
+      "title": "Day 76 — Gentle Discernment of Desire",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 76
+    },
+    {
+      "id": "day-077",
+      "path": "chapters/077.md",
+      "type": "devotional",
+      "title": "Day 77 — Tears Are Not the Work",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 77
+    },
+    {
+      "id": "day-078",
+      "path": "chapters/078.md",
+      "type": "devotional",
+      "title": "Day 78 — The Jubilee That Wants Company",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 78
+    },
+    {
+      "id": "day-079",
+      "path": "chapters/079.md",
+      "type": "devotional",
+      "title": "Day 79 — The Sorrow That Comes From Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 79
+    },
+    {
+      "id": "day-080",
+      "path": "chapters/080.md",
+      "type": "devotional",
+      "title": "Day 80 — The Tender Weight of Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 80
+    },
+    {
+      "id": "day-081",
+      "path": "chapters/081.md",
+      "type": "devotional",
+      "title": "Day 81 — Do Not Leave the Human Jesus",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 81
+    },
+    {
+      "id": "day-082",
+      "path": "chapters/082.md",
+      "type": "devotional",
+      "title": "Day 82 — When the Fire Feels Low",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 82
+    },
+    {
+      "id": "day-083",
+      "path": "chapters/083.md",
+      "type": "devotional",
+      "title": "Day 83 — Stay With the Wounded Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 83
+    },
+    {
+      "id": "day-084",
+      "path": "chapters/084.md",
+      "type": "devotional",
+      "title": "Day 84 — When I Lost My Way",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 84
+    },
+    {
+      "id": "day-085",
+      "path": "chapters/085.md",
+      "type": "devotional",
+      "title": "Day 85 — The One Who Walks Beside You",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 85
+    },
+    {
+      "id": "day-086",
+      "path": "chapters/086.md",
+      "type": "devotional",
+      "title": "Day 86 — The Fruit Tells the Tree",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 86
+    },
+    {
+      "id": "day-087",
+      "path": "chapters/087.md",
+      "type": "devotional",
+      "title": "Day 87 — Seek Light, Then Rest",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 87
+    },
+    {
+      "id": "day-088",
+      "path": "chapters/088.md",
+      "type": "devotional",
+      "title": "Day 88 — Gifts Are Not a Ranking",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 88
+    },
+    {
+      "id": "day-089",
+      "path": "chapters/089.md",
+      "type": "devotional",
+      "title": "Day 89 — The Light That Arrives Unannounced",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 89
+    },
+    {
+      "id": "day-090",
+      "path": "chapters/090.md",
+      "type": "devotional",
+      "title": "Day 90 — Walking in the Light With Another",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 90
+    },
+    {
+      "id": "day-091",
+      "path": "chapters/091.md",
+      "type": "devotional",
+      "title": "Day 91 — Choosing the Way of Trust",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 91
+    },
+    {
+      "id": "day-092",
+      "path": "chapters/092.md",
+      "type": "devotional",
+      "title": "Day 92 — Loving Without Wages",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 92
+    },
+    {
+      "id": "day-093",
+      "path": "chapters/093.md",
+      "type": "devotional",
+      "title": "Day 93 — Living Within the Great Palace",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 93
+    },
+    {
+      "id": "day-094",
+      "path": "chapters/094.md",
+      "type": "devotional",
+      "title": "Day 94 — Walking in Truth",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 94
+    },
+    {
+      "id": "day-095",
+      "path": "chapters/095.md",
+      "type": "devotional",
+      "title": "Day 95 — The Wound That Turns the Soul to Ash",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 95
+    },
+    {
+      "id": "day-096",
+      "path": "chapters/096.md",
+      "type": "devotional",
+      "title": "Day 96 — Thirst Between Earth and Heaven",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 96
+    },
+    {
+      "id": "day-097",
+      "path": "chapters/097.md",
+      "type": "devotional",
+      "title": "Day 97 — The Soul as a Vast and Holy World",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 97
+    },
+    {
+      "id": "day-098",
+      "path": "chapters/098.md",
+      "type": "devotional",
+      "title": "Day 98 — The Presence Chamber",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 98
+    },
+    {
+      "id": "day-099",
+      "path": "chapters/099.md",
+      "type": "devotional",
+      "title": "Day 99 — God Living Within",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 99
+    },
+    {
+      "id": "day-100",
+      "path": "chapters/100.md",
+      "type": "devotional",
+      "title": "Day 100 — The Presence That Never Leaves",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 100
+    },
+    {
+      "id": "day-101",
+      "path": "chapters/101.md",
+      "type": "devotional",
+      "title": "Day 101 — Two Movements, One Life",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 101
+    },
+    {
+      "id": "day-102",
+      "path": "chapters/102.md",
+      "type": "devotional",
+      "title": "Day 102 — One With the Living God",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 102
+    },
+    {
+      "id": "day-103",
+      "path": "chapters/103.md",
+      "type": "devotional",
+      "title": "Day 103 — Filled with God",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 103
+    },
+    {
+      "id": "day-104",
+      "path": "chapters/104.md",
+      "type": "devotional",
+      "title": "Day 104 — The Quiet Center",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 104
+    },
+    {
+      "id": "day-105",
+      "path": "chapters/105.md",
+      "type": "devotional",
+      "title": "Day 105 — Living for Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 105
+    },
+    {
+      "id": "day-106",
+      "path": "chapters/106.md",
+      "type": "devotional",
+      "title": "Day 106 — The Love That Stirs Within",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 106
+    },
+    {
+      "id": "day-107",
+      "path": "chapters/107.md",
+      "type": "devotional",
+      "title": "Day 107 — The Temple of Quiet",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 107
+    },
+    {
+      "id": "day-108",
+      "path": "chapters/108.md",
+      "type": "devotional",
+      "title": "Day 108 — A Peace That Stays",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 108
+    },
+    {
+      "id": "day-109",
+      "path": "chapters/109.md",
+      "type": "devotional",
+      "title": "Day 109 — A Holy Fear That Keeps Us Awake",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 109
+    },
+    {
+      "id": "day-110",
+      "path": "chapters/110.md",
+      "type": "devotional",
+      "title": "Day 110 — Prayer Is for the Cross",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 110
+    },
+    {
+      "id": "day-111",
+      "path": "chapters/111.md",
+      "type": "devotional",
+      "title": "Day 111 — Mary and Martha Together",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 111
+    },
+    {
+      "id": "day-112",
+      "path": "chapters/112.md",
+      "type": "devotional",
+      "title": "Day 112 — Complementary Sisters",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 112
+    },
+    {
+      "id": "day-113",
+      "path": "chapters/113.md",
+      "type": "devotional",
+      "title": "Day 113 — Love Made Visible",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 113
+    },
+    {
+      "id": "day-114",
+      "path": "chapters/114.md",
+      "type": "devotional",
+      "title": "Day 114 — Walking the Castle",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 114
+    },
+    {
+      "id": "epilogue",
+      "path": "epilogue.md",
+      "type": "afterword",
+      "title": "Epilogue: A Blessing for the Journey Inward",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    }
+  ],
+  "excluded": [
+    {
+      "path": "blank.md",
+      "reason": "Empty layout placeholder; omission preserves rendered manuscript input."
+    },
+    {
+      "path": "back-cover.md",
+      "reason": "Cover copy is not included by the compiler."
+    },
+    {
+      "path": "README.md",
+      "reason": "Repository introduction, not manuscript content."
+    }
+  ]
+}

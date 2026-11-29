@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "the-interior-castle",
+  "workType": "adaptation",
+  "title": "The Interior Castle",
+  "subtitle": "A Retelling of St. Teresa of Ávila's Classic",
+  "author": "Michael Collins",
+  "sourceAuthors": [
+    "Teresa of Ávila"
+  ],
+  "sourceWorks": [
+    {
+      "title": "The Interior Castle; or, The Mansions",
+      "authors": [
+        "Teresa of Ávila"
+      ],
+      "edition": "Translated by the Benedictines of Stanbrook; revised and annotated, with an introduction, by Benedict Zimmerman. Third edition with additional notes, London: Thomas Baker, 1921.",
+      "provenance": "Maintainer-supplied source: https://archive.org/details/interiorcastleor00tere/page/n7/mode/2up. Direct scan PDF: https://archive.org/download/interiorcastleor00tere/interiorcastleor00tere.pdf. Internet Archive metadata and the scanned title-page OCR identify the 1921 third edition, not the earlier 1912 edition. The title page credits the Benedictines of Stanbrook as translators and Prior Zimmerman as reviser, annotator, and introduction author; an acknowledgment identifies him as Benedict Zimmerman. These editorial roles are separate from Teresa of Ávila, the original author. Michael Collins offers a modern contemplative retelling in 114 daily selections with breath prayers, not a scholarly or verbatim translation. The first-person devotional voice is part of the retelling, not an assertion that its modern wording or prayers are literal historical quotations. The daily divisions are a modern arrangement, not Teresa’s original chapter numbering. This historical reference does not establish publication or full-text web eligibility for the modern work."
+    }
+  ],
+  "summary": "Teresa of Ávila’s castle of the soul becomes a journey of prayer, humility, discernment, and love in 114 short daily readings. Each modern retelling closes with a breath prayer, drawing contemplation toward ordinary service.",
+  "description": "Michael Collins retells Teresa of Ávila’s Interior Castle in a warm contemporary voice, following the inward journey from the gate of prayer through distraction, dryness, consolation, longing, and union with God. The castle, hidden spring, silkworm and butterfly, Bridegroom, and inner chamber carry reflections on receiving grace without forcing experience. The later readings emphasize Christ’s humanity, humble discernment, and the practical fruit of prayer in kindness and service, bringing Mary’s listening and Martha’s work together. One hundred fourteen brief readings each retain a simple breath prayer; a preface and blessing in the epilogue frame the journey. This is a modern contemplative retelling of a Christian mystical classic, rather than a critical edition, a new scholarly translation, or a collection of verbatim quotations.",
+  "keywords": [
+    "Teresa of Ávila",
+    "Interior Castle",
+    "contemplative prayer",
+    "breath prayer",
+    "seven mansions",
+    "union with God",
+    "Mary and Martha"
+  ],
+  "themes": [
+    "prayer",
+    "divine-presence",
+    "humility",
+    "love",
+    "surrender",
+    "trust",
+    "spiritual-growth"
+  ],
+  "traditions": [
+    "Christianity",
+    "Carmelite spirituality",
+    "Christian contemplation"
+  ],
+  "language": "en",
+  "cover": {
+    "front": "artwork/cover.png"
+  },
+  "publication": {
+    "status": "unverified",
+    "edition": null,
+    "publishedAt": null,
+    "freeWebEligibleAt": null,
+    "rightsStatus": "unresolved",
+    "metadataReview": "pending"
+  },
+  "links": {
+    "github": "https://github.com/wisdomwater/the-interior-castle",
+    "amazon": "https://www.amazon.com/dp/B0GMGX76YM"
+  },
+  "formats": [
+    "pdf",
+    "paperback",
+    "epub",
+    "docx",
+    "md"
+  ]
+}
